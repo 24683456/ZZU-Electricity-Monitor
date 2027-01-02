@@ -1,0 +1,32 @@
+[
+  {
+    "time": "01-01 03:16:39",
+    "light_Balance": 334.6,
+    "ac_Balance": 20.9
+  },
+  {
+    "time": "01-01 09:02:18",
+    "light_Balance": 334.6,
+    "ac_Balance": 20.9
+  },
+  {
+    "time": "01-01 19:59:53",
+    "light_Balance": 329.6,
+    "ac_Balance": 20.9
+  },
+  {
+    "time": "01-02 03:36:29",
+    "light_Balance": 325.6,
+    "ac_Balance": 20.9
+  },
+  {
+    "time": "01-02 09:00:10",
+    "light_Balance": 324.6,
+    "ac_Balance": 20.9
+  },
+  {
+    "time": "01-02 18:59:13",
+    "light_Balance": 321.6,
+    "ac_Balance": 20.9
+  }
+]
